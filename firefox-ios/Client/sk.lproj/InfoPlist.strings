@@ -17,13 +17,10 @@
 "NSLocationWhenInUseUsageDescription" = "Stránky, ktoré navštevujete, môžu žiadať prezradiť vašu polohu.";
 
 /* Privacy - Microphone Usage Description */
-"NSMicrophoneUsageDescription" = "Firefox používa váš mikrofón na nahrávanie zvuku.";
+"NSMicrophoneUsageDescription" = "Firefox používa váš mikrofón na nahrávanie a odosielanie zvuku.";
 
 /* Privacy - Photo Library Additions Usage Description */
 "NSPhotoLibraryAddUsageDescription" = "Toto vám umožňuje ukladať fotky.";
-
-/* Privacy - Speech Recognition Usage Description */
-"NSSpeechRecognitionUsageDescription" = "Firefox používa rozpoznávanie reči na prevod vášho hlasu na text pre hlasové vyhľadávanie.";
 
 /* (No Comment) */
 "Scan QR Code" = "Skenovanie QR kódu";
