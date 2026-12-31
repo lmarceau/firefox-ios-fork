@@ -64,6 +64,9 @@
 /* In the AI Controls settings, in the AI powered features section, this is the text that indicates the feature is turned off. */
 "Settings.AIControls.AIPoweredFeaturesSection.BlockedStatus.v151" = "തടഞ്ഞവ";
 
+/* In the AI Controls settings, in the AI powered features section, this is the title that describes the Quick Answers feature */
+"Settings.AIControls.AIPoweredFeaturesSection.QuickAnswersSection.Title.v154" = "ഉടന്മറുപടികൾ";
+
 /* In the AI Controls settings, in the AI powered features section, this is the title that describes the translation feature */
 "Settings.AIControls.AIPoweredFeaturesSection.TranslationSection.Title.v151" = "മൊഴിമാറ്റം";
 
@@ -234,9 +237,6 @@
 
 /* This is the section title for the gestures features under the Summarize settings section. */
 "Settings.Summarize.GesturesSection.Title.v142" = "ആംഗ്യങ്ങൾ";
-
-/* The accessibility label for the language picker button in the Summarize settings. */
-"Settings.Summarize.LanguageSection.PickerButtonAccessibilityLabel.v149" = "മൊഴി തിരഞ്ഞെടുക്കുക";
 
 /* The title for the language choose section for the summarizer inside the Summarize settings. */
 "Settings.Summarize.LanguageSection.Title.v149" = "മൊഴി";
